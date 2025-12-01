@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Login - NOTEIFY</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<!-- Sticky site header -->
+	<header class="site-header">
+		<div class="header-inner">
+			<h4 class="site-title">NOTEIFY</h4>
+			<nav class="header-buttons" aria-label="Primary">
+				<button class="btn" data-href="index.html">Home</button>
+				<button class="btn" data-href="register.html">Register</button>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<div class="auth-wrapper">
+			<div class="login-card" role="dialog" aria-labelledby="loginTitle">
+				<button class="close-btn" aria-label="Close login form">×</button>
+				<h2 id="loginTitle">Login</h2>
+				<form id="loginForm" novalidate>
+					<label for="username">Username</label>
+					<input id="username" name="username" type="text" autocomplete="username" required />
+					<label for="password">Password</label>
+					<div class="password-field">
+						<input id="password" name="password" type="password" autocomplete="current-password" required />
+						<button type="button" class="btn btn-small toggle-pass" aria-pressed="false">see</button>
+					</div>
+					<div class="forgot-row">
+						<a class="forgot-link" href="#">Forgot password?</a>
+					</div>
+					<div class="form-actions">
+						<a class="btn btn-secondary" href="register.html">Sign up</a>
+						<button type="submit" class="btn btn-login">Login</button>
+					</div>
+				</form>
+			</div>
+		</div>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>

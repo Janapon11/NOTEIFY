@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - NOTEIFY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky site header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <h4 class="site-title">NOTEIFY</h4>
+            <nav class="header-buttons" aria-label="Primary">
+                <button class="btn" data-href="index.html">Home</button>
+                <button class="btn" data-href="login.html">Login</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="auth-wrapper">
+            <div class="login-card" role="dialog" aria-labelledby="registerTitle">
+                <button class="close-btn" aria-label="Close register form">×</button>
+                <h2 id="registerTitle">Register</h2>
+                <form id="registerForm" novalidate>
+                    <label for="username">Username</label>
+                    <input id="username" name="username" type="text" autocomplete="username" required />
+                    <label for="password">Password</label>
+                    <div class="password-field">
+                        <input id="password" name="password" type="password" autocomplete="new-password" required />
+                        <button type="button" class="btn btn-small toggle-pass" aria-pressed="false">see</button>
+                    </div>
+                    <label for="firstname">First Name</label>
+                    <input id="firstname" name="firstname" type="text" autocomplete="given-name" required />
+                    <label for="surname">Surname</label>
+                    <input id="surname" name="surname" type="text" autocomplete="family-name" required />
+                    <label for="age">Age</label>
+                    <input id="age" name="age" type="number" min="0" max="120" required />
+                    <div class="form-actions">
+                        <a class="btn btn-secondary" href="login.html">Sign in</a>
+                        <button type="submit" class="btn btn-login">Register</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

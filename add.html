@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Note - NOTEIFY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky site header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <h4 class="site-title">NOTEIFY</h4>
+            <nav class="header-buttons" aria-label="Primary">
+                <button class="btn" data-href="login.html">Login</button>
+                <button class="btn btn-cta" data-href="register.html">Register</button>
+            </nav>
+            <div class="header-profile" id="headerProfile">
+                <span class="profile-name" id="profileName">Guest</span>
+                <button class="profile-btn" id="profileBtn" aria-label="Profile menu" aria-haspopup="true" aria-expanded="false">
+                    <div class="profile-avatar">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="16" fill="#e6e7eb"/>
+                            <circle cx="16" cy="13" r="6" fill="#2563eb"/>
+                            <ellipse cx="16" cy="24" rx="8" ry="5" fill="#2563eb"/>
+                        </svg>
+                        <span class="profile-indicator" id="profileIndicator"></span>
+                    </div>
+                    <span class="profile-arrow" id="profileArrow">▼</span>
+                </button>
+                <div class="profile-dropdown" id="profileDropdown">
+                    <button class="dropdown-item" id="logoutBtn">Log out</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="auth-wrapper">
+            <div class="login-card" role="dialog" aria-labelledby="addTitle">
+                <button class="close-btn" aria-label="Close add note form" onclick="window.history.back();">×</button>
+                <h2 id="addTitle">Add New Note</h2>
+                <form id="addNoteForm" novalidate>
+                    <label for="noteTitle">Title</label>
+                    <input id="noteTitle" name="noteTitle" type="text" placeholder="Enter note title" required />
+                    <label for="noteDescription">Description</label>
+                    <textarea id="noteDescription" name="noteDescription" placeholder="Enter note description" rows="6" required></textarea>
+                    <div class="form-actions">
+                        <a class="btn btn-secondary" href="dashboard.html">Cancel</a>
+                        <button type="submit" class="btn btn-login">Save Note</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
